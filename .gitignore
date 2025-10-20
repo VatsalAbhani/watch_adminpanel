@@ -1,0 +1,49 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+ENV/
+.env
+.env.*
+
+# FastAPI / Uvicorn
+*.sqlite3
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+.cache/
+coverage/
+.npm/
+.npmrc
+
+# Vite
+*.local
+*.tsbuildinfo
+
+# Alembic
+watchstory-backend/backend/alembic/versions/*.pyc
+
+# Package locks (keep one canonical if desired)
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Misc
+*.tmp
+*.bak
+*.orig
